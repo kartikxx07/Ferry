@@ -1,0 +1,15 @@
+config.cfg
+environment/client_secret_712032734309-i3iiq0pqdh54ffqm5qkil8h4j6d33umi.apps.googleusercontent.com.json
+/Users/kartikayluthra/Desktop/email-assistant/.venv
+/Users/kartikayluthra/Desktop/email-assistant/encoder/.env
+.venv/
+__pycache__/
+*.pyc
+encoder/.env
+agents/.env
+.env
+**/.env
+
+.env
+**/.env
+.venv/
